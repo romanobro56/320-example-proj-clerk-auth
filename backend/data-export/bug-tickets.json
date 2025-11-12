@@ -1,0 +1,110 @@
+[
+  {
+    "id": 7,
+    "title": "Bug Bug Bug",
+    "body": "Blogs looking good but images too small.",
+    "severity": "LOW",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T01:18:31.706Z",
+    "updatedAt": "2025-05-04T01:18:31.706Z",
+    "bug_link": "https://ajfairbanks.me/#/blogs",
+    "projectId": 4,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7"
+  },
+  {
+    "id": 8,
+    "title": "Lifespan",
+    "body": "It says I'm going to live 94 years with you? This can't be right.",
+    "severity": "LOW",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T01:28:06.204Z",
+    "updatedAt": "2025-05-04T01:28:06.204Z",
+    "bug_link": "https://myyouthspan.com/",
+    "projectId": 5,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA"
+  },
+  {
+    "id": 9,
+    "title": "No location",
+    "body": "You need the description",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T01:28:27.265Z",
+    "updatedAt": "2025-05-04T01:28:27.265Z",
+    "bug_link": null,
+    "projectId": 5,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA"
+  },
+  {
+    "id": 10,
+    "title": "PDF loader",
+    "body": "The pdf doesn't load all the time",
+    "severity": "HIGH",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T01:30:24.655Z",
+    "updatedAt": "2025-05-04T01:30:24.655Z",
+    "bug_link": "https://ajfairbanks.me/#/resume",
+    "projectId": 4,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA"
+  },
+  {
+    "id": 12,
+    "title": "What's up CS320?",
+    "body": "Nothing to be added here.",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:01:31.287Z",
+    "updatedAt": "2025-05-04T02:01:31.287Z",
+    "bug_link": null,
+    "projectId": 6,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 13,
+    "title": "Or report bugs!",
+    "body": "The location of this bug is on the calendar",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:20:27.008Z",
+    "updatedAt": "2025-05-04T02:20:27.008Z",
+    "bug_link": "https://github.com",
+    "projectId": 7,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 6,
+    "title": "Trend text too small",
+    "body": "On some of the graphs, the text is too small to read. Please make it bigger for bad eyes.",
+    "severity": "CRITICAL",
+    "status": "IN_PROGRESS",
+    "createdAt": "2025-05-04T01:15:41.539Z",
+    "updatedAt": "2025-05-04T02:24:58.331Z",
+    "bug_link": "https://rmpstats.vercel.app/?page=trends",
+    "projectId": 3,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7"
+  },
+  {
+    "id": 11,
+    "title": "Help button too small and doesn't work",
+    "body": "The help page is useless and there isn't enough to help me here. You reproduce it by clicking the help button.",
+    "severity": "CRITICAL",
+    "status": "RESOLVED",
+    "createdAt": "2025-05-04T01:32:25.626Z",
+    "updatedAt": "2025-05-04T02:30:38.901Z",
+    "bug_link": "https://rmpstats.vercel.app/?page=help",
+    "projectId": 3,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA"
+  },
+  {
+    "id": 5,
+    "title": "Miscellaneous",
+    "body": "There's an issue with professor Mark Wilson when selecting Misc. There are no reviews here, which seems like an issue.",
+    "severity": "HIGH",
+    "status": "RESOLVED",
+    "createdAt": "2025-05-04T01:06:35.866Z",
+    "updatedAt": "2025-05-09T14:31:45.575Z",
+    "bug_link": "https://rmpstats.vercel.app/?page=professor&id=2936075",
+    "projectId": 3,
+    "authorId": "user_2wbqZovqrzW9ZY4Wip0WWNHtQDc"
+  }
+]

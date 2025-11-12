@@ -1,0 +1,111 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  clerkId             String               @id
+  username            String               @unique
+  email               String               @unique
+  role                UserRole?            @default(DEVELOPER)
+  
+  projectPosts        ProjectPost[]
+  discussionResponses DiscussionResponse[]
+  bugTickets          BugTicket[]
+  reportTickets       ReportTicket[]
+}
+
+model ProjectPost {
+  id                 Int       @id @default(autoincrement())
+  name               String
+  projectLink        String
+  projectDescription String
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime? @updatedAt
+
+  author             User      @relation(fields: [authorId], references: [clerkId], onDelete: Cascade)
+  authorId           String
+  discussionResponses DiscussionResponse[]
+  bugTickets          BugTicket[]
+}
+
+model DiscussionResponse {
+  id        Int      @id @default(autoincrement())
+  content   String
+  createdAt DateTime @default(now())
+
+  projectPost ProjectPost? @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  projectId   Int?
+
+  author   User @relation(fields: [authorId], references: [clerkId])
+  authorId String
+
+  parentId     Int?
+  parentThread DiscussionResponse?  @relation("threads", fields: [parentId], references: [id], onDelete: Cascade)
+  subThreads   DiscussionResponse[] @relation("threads")
+  bugTicket    BugTicket?           @relation(fields: [bugTicketId], references: [id], onDelete: Cascade)
+  bugTicketId  Int?
+}
+
+model BugTicket {
+  id        Int            @id @default(autoincrement())
+  title     String
+  body      String
+  severity  TicketSeverity
+  status    TicketStatus
+  createdAt DateTime       @default(now())
+  updatedAt DateTime?      @updatedAt
+  bug_link  String?
+
+  discussionResponses DiscussionResponse[]
+
+  projectPost ProjectPost @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  projectId   Int
+
+  author   User @relation(fields: [authorId], references: [clerkId], onDelete: Cascade)
+  authorId String
+}
+
+/// Prisma inherently does not support inheritance, ReportTicket and BugTicket will be separate
+/// Let's not overcomplicate reports - rather than select from violation we can just let the user type for now
+model ReportTicket {
+  id        Int            @id @default(autoincrement())
+  title     String
+  body      String
+  severity  TicketSeverity
+  status    TicketStatus
+  createdAt DateTime       @default(now())
+  updatedAt DateTime?      @updatedAt
+
+  author   User @relation(fields: [authorId], references: [clerkId], onDelete: Cascade)
+  authorId String
+}
+
+enum TicketStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+  CLOSED
+}
+
+enum TicketSeverity {
+  LOW
+  MEDIUM
+  HIGH
+  CRITICAL
+}
+
+enum UserRole {
+  ADMIN
+  DEVELOPER
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "clerkId": "user_2wESBByucMictrsAvPzbXjoXPJk",
+    "username": "testing123123",
+    "email": "testing@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wET310GpPFFpK95Chg8pcpti2r",
+    "username": "testingtesting",
+    "email": "tessttting@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "username": "megemann",
+    "email": "austinjf2005@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wEXDvBwEqKkopRRPbTIxPzgMB1",
+    "username": "untakenusername",
+    "email": "untakenemail@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wbqZovqrzW9ZY4Wip0WWNHtQDc",
+    "username": "triangleman",
+    "email": "fairbanksman1@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "username": "cs320god",
+    "email": "cs320god@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "username": "jaimeprofessorbountyhunter",
+    "email": "bountyhunter@gmail.com",
+    "role": "DEVELOPER"
+  },
+  {
+    "clerkId": "user_2wnMIxIzwouPEqdOci0vCgn7SnT",
+    "username": "afairba",
+    "email": "afairbanks@umass.edu",
+    "role": "DEVELOPER"
+  }
+]

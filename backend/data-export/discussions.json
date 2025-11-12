@@ -1,0 +1,182 @@
+[
+  {
+    "id": 12,
+    "content": "Awesome project man! I love seeing these advanced insights.",
+    "createdAt": "2025-05-04T01:07:41.035Z",
+    "projectId": 3,
+    "authorId": "user_2wbqZovqrzW9ZY4Wip0WWNHtQDc",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 13,
+    "content": "What do you guys think?",
+    "createdAt": "2025-05-04T01:09:52.057Z",
+    "projectId": 4,
+    "authorId": "user_2wbqZovqrzW9ZY4Wip0WWNHtQDc",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 14,
+    "content": "I agree!",
+    "createdAt": "2025-05-04T01:13:40.160Z",
+    "projectId": 3,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "parentId": 12,
+    "bugTicketId": null
+  },
+  {
+    "id": 15,
+    "content": "RMPStats Go!",
+    "createdAt": "2025-05-04T01:14:28.369Z",
+    "projectId": 3,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 16,
+    "content": "I can talk to myself!",
+    "createdAt": "2025-05-04T01:16:11.187Z",
+    "projectId": 3,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "parentId": 15,
+    "bugTicketId": null
+  },
+  {
+    "id": 17,
+    "content": "Your resume is awesome!",
+    "createdAt": "2025-05-04T01:18:46.446Z",
+    "projectId": 4,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "parentId": 13,
+    "bugTicketId": null
+  },
+  {
+    "id": 18,
+    "content": "Uhhh please do more",
+    "createdAt": "2025-05-04T01:19:10.044Z",
+    "projectId": 4,
+    "authorId": "user_2wbrR2HvCgV3QHFLumKGZd7bIA7",
+    "parentId": 13,
+    "bugTicketId": null
+  },
+  {
+    "id": 19,
+    "content": "cs320god is a great username",
+    "createdAt": "2025-05-04T01:29:00.094Z",
+    "projectId": 5,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 20,
+    "content": "You can collapse comments btw",
+    "createdAt": "2025-05-04T01:29:27.355Z",
+    "projectId": 4,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 21,
+    "content": "Comments are here too!",
+    "createdAt": "2025-05-04T01:30:47.833Z",
+    "projectId": null,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": null,
+    "bugTicketId": 10
+  },
+  {
+    "id": 22,
+    "content": "and nest here too!",
+    "createdAt": "2025-05-04T01:30:54.944Z",
+    "projectId": null,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": 21,
+    "bugTicketId": 10
+  },
+  {
+    "id": 23,
+    "content": "This bug is really just a good feature.",
+    "createdAt": "2025-05-04T01:32:55.859Z",
+    "projectId": null,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": null,
+    "bugTicketId": 5
+  },
+  {
+    "id": 24,
+    "content": "Discuss the Discussion",
+    "createdAt": "2025-05-04T01:33:14.104Z",
+    "projectId": 3,
+    "authorId": "user_2wbsdvgN7QzMF3j0yHGAzE9K7eA",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 25,
+    "content": "You can share things!",
+    "createdAt": "2025-05-04T02:20:09.701Z",
+    "projectId": 7,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": null,
+    "bugTicketId": null
+  },
+  {
+    "id": 26,
+    "content": "Reply in threads!",
+    "createdAt": "2025-05-04T02:22:46.433Z",
+    "projectId": 3,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": 12,
+    "bugTicketId": null
+  },
+  {
+    "id": 27,
+    "content": "Reply here too!",
+    "createdAt": "2025-05-04T02:23:01.070Z",
+    "projectId": null,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": null,
+    "bugTicketId": 5
+  },
+  {
+    "id": 28,
+    "content": "keep replying!",
+    "createdAt": "2025-05-04T02:24:35.685Z",
+    "projectId": 3,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": 12,
+    "bugTicketId": null
+  },
+  {
+    "id": 29,
+    "content": "Can add comments here too!",
+    "createdAt": "2025-05-04T02:24:50.885Z",
+    "projectId": null,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": null,
+    "bugTicketId": 6
+  },
+  {
+    "id": 30,
+    "content": "this is awesome",
+    "createdAt": "2025-05-09T14:31:15.576Z",
+    "projectId": 3,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": 12,
+    "bugTicketId": null
+  },
+  {
+    "id": 31,
+    "content": "in ",
+    "createdAt": "2025-05-09T14:32:01.258Z",
+    "projectId": null,
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq",
+    "parentId": 23,
+    "bugTicketId": 5
+  }
+]

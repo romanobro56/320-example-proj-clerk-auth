@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Report bug: What's up CS320?",
+    "body": "try again\n\nReported bug ID: 12",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:12:30.203Z",
+    "updatedAt": "2025-05-04T02:12:30.203Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 2,
+    "title": "Report bug: Miscellaneous",
+    "body": "Submit rules violations!\n\nReported bug ID: 5",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:23:19.697Z",
+    "updatedAt": "2025-05-04T02:23:19.697Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 3,
+    "title": "Report discussion: This bug is really just a good.",
+    "body": "Here too!\n\nReported discussion ID: 23",
+    "severity": "CRITICAL",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:23:28.905Z",
+    "updatedAt": "2025-05-04T02:23:28.905Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 4,
+    "title": "Report project: RMPStats",
+    "body": "Report any issues with projects and assign severities!\n\nReported project ID: 3",
+    "severity": "HIGH",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:28:07.966Z",
+    "updatedAt": "2025-05-04T02:28:07.966Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 5,
+    "title": "Report discussion: Awesome project man! I love se.",
+    "body": "Here too!\n\nReported discussion ID: 12",
+    "severity": "MEDIUM",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:28:15.284Z",
+    "updatedAt": "2025-05-04T02:28:15.284Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 6,
+    "title": "Report bug: Help button too small and doesn't work",
+    "body": "Even with bugs!\n\nReported bug ID: 11",
+    "severity": "LOW",
+    "status": "OPEN",
+    "createdAt": "2025-05-04T02:28:24.169Z",
+    "updatedAt": "2025-05-04T02:28:24.169Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  },
+  {
+    "id": 7,
+    "title": "Report discussion: This bug is really just a good.",
+    "body": "hhh\n\nReported discussion ID: 23",
+    "severity": "CRITICAL",
+    "status": "OPEN",
+    "createdAt": "2025-05-09T14:32:28.182Z",
+    "updatedAt": "2025-05-09T14:32:28.182Z",
+    "authorId": "user_2vpCH1eufT3e0fYMgSVJepvW7Mq"
+  }
+]

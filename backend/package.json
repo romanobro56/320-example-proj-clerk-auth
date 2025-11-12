@@ -1,0 +1,31 @@
+{
+  "name": "back-end",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "node dist/server.js",
+    "updatedb": "npx prisma db push --force-reset & npx prisma generate",
+    "export-data": "tsc && node dist/export-data.js",
+    "import-data": "tsc && node dist/import-data.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.5.0",
+    "cookie-parser": "~1.4.4",
+    "cors": "^2.8.5",
+    "debug": "~2.6.9",
+    "express": "^4.21.2",
+    "http-errors": "~1.6.3",
+    "jade": "^1.9.2",
+    "morgan": "~1.9.1",
+    "prisma": "^6.5.0",
+    "typescript": "^5.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.14.0"
+  },
+  "prisma": {
+    "schema": "./src/prisma/schema.prisma"
+  }
+}
